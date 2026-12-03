@@ -134,7 +134,7 @@ The redesign must keep all current feature routes and controls, including:
 11. Bots and supported channels, usage/diagnostics, GitHub view/integrations and optional remote capabilities already present in the fork.
 12. Settings, Light/Dark, accent/VS Code themes, wallpapers, accessibility preferences, updater and quick overlay/native integrations.
 
-The audit does not authorize deleting or disabling any of these. Cloud/remote features are not to be expanded by importing upstream changes; preserve the fork's existing scope and permission gates.
+The audit does not authorize deleting or disabling any of the approved local features. The established local-first scope takes precedence: do not reintroduce PandaCode Connect, Cloud Relay, remote login or cloud-agent dependencies through upstream sync. Existing external integrations remain subject to their current opt-in and permission gates; no new network behavior is authorized.
 
 ## 7. Upstream comparison and selective-backport assessment
 
