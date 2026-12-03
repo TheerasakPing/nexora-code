@@ -58,7 +58,7 @@
 | Task ID | Worker ID | Commit / patch | Tests / evidence | Risk / incomplete | Team Lead review |
 | --- | --- | --- | --- | --- | --- |
 | PUI-01 | TEAM_LEAD_SERIAL | `b734344cdd0f30b47ed50ea5041104da3f1d55da` planner commit | GitHub metadata, branch search and compare endpoint | canonical integration merge target still needs owner confirmation | PASS |
-| PUI-02–PUI-05 | TEAM_LEAD_SERIAL | `df8953aca166892d2c02dbb577ea03e242afba14` audit report commit | Source files and upstream/fork comparisons reviewed; no runtime tests run | Full source parity and independent reviewer remain pending | PASS for Phase 1 audit only |
+| PUI-02–PUI-05 | TEAM_LEAD_SERIAL | `ea0afa6e56670aef154d90ea6017a04274be7d2e` audit report commit | Source files and upstream/fork comparisons reviewed; no runtime tests run | Full source parity and independent reviewer remain pending | PASS for Phase 1 audit only |
 
 ## E. Final Team Lead review / handoff
 
@@ -70,7 +70,7 @@
 - **Owner approval for side effects/main/release:** No such side effects requested or performed.
 - **Final GO / NO-GO:** GO for Phase 1 audit completion and Phase 2 design-token planning; NO-GO for implementation acceptance until new Phase 2 planner and tests.
 - **Team Lead / review date:** ChatGPT / 2026-12-03.
-- **Commit / PR / file links:** Branch `feature/ui-redesign/minimal-premium`; audit `docs/nexora/REDESIGN-PHASE1-AUDIT-2026-12-03.md`; audit report commit `df8953aca166892d2c02dbb577ea03e242afba14`.
+- **Commit / PR / file links:** Branch `feature/ui-redesign/minimal-premium`; audit `docs/nexora/REDESIGN-PHASE1-AUDIT-2026-12-03.md`; audit report commit `ea0afa6e56670aef154d90ea6017a04274be7d2e`.
 - **Blockers and next tasks:** Confirm canonical Nexora merge target; enumerate full UI browser tests; create Phase 2 planner; complete broader U1 source parity before selecting upstream backports.
 
 ## F. Mandatory remaining-work report — NC-TEAM-002
